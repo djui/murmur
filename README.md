@@ -123,3 +123,5 @@ Speech recognition by Voz, based on NVIDIA Parakeet TDT 0.6B v3 (CC BY 4.0). Who
 and Tongue by Desert Ant Labs under the Desert Ant Labs Source-Available License (free up to 100k monthly
 active devices). Loading a Desert Ant model reports an anonymous usage count to Desert Ant Labs for licensing.
 Updates by Sparkle.
+
+Murmur's own code is under the [MIT License](LICENSE). The models above keep their own licenses.
